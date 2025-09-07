@@ -1,0 +1,5 @@
+{
+  "name": "AI Trend Sentiment Dashboard",
+  "description": "An AI-powered dashboard that provides summaries and sentiment analysis for trending topics discussed by the public.",
+  "requestFramePermissions": []
+}
